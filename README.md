@@ -43,3 +43,7 @@ This project is for educational and analytical purposes only. It does not provid
 Created by Tom.
 
 **Project status:** In development.
+
+## Preview
+
+![Trading Analyzer XAUUSD](trading-analyzer.png)
